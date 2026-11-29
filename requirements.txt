@@ -1,0 +1,8 @@
+eas @ git+https://github.com/uoftcprg/exp-a-spiel.git@180a1251193ac6c1a4bdf954e77cfa751ef701b1
+jpype1~=1.7.1
+jsonlines~=4.0.0
+numpy~=2.5.4
+open-spiel~=2.0.2
+pokerkit~=0.7.7
+pygambit~=16.7.0
+scipy~=1.18.1
